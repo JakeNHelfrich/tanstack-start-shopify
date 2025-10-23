@@ -5,6 +5,10 @@ import { getPunkSongs } from '@/data/demo.punk-songs'
 export const Route = createFileRoute('/demo/start/ssr/spa-mode')({
   ssr: false,
   component: RouteComponent,
+  loader: async () => {
+    console.log("FOO!");
+    await new Promise((res) => setTimeout(() => res(null), 10000))
+  },
 })
 
 function RouteComponent() {
