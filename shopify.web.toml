@@ -1,0 +1,11 @@
+roles = ["frontend"]
+
+auth_callback_path = [ ]
+
+webhooks_path = ""
+
+port = 3000
+
+[commands]
+dev = "npm run dev"
+build = "npm run build"
