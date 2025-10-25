@@ -1,6 +1,6 @@
 client_id = "b37c8c53cfb008f03ce73ee445de7a81"
 name = "jake-tanstack-local"
-application_url = "https://example.com"
+application_url = "https://shopify.dev/apps/default-app-home"
 embedded = true
 
 [webhooks]
