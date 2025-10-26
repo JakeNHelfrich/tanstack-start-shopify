@@ -14,7 +14,7 @@ function App() {
       </ClientOnly>
 
       <s-section heading="About">
-        <s-paragraph>This is a tanstack-start shopify app template.</s-paragraph>
+        <s-paragraph>This is a tanstack-start shopify app.</s-paragraph>
       </s-section>
     </s-page>
   )
