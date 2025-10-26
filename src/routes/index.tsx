@@ -1,8 +1,16 @@
 import { createFileRoute } from '@tanstack/react-router'
-export const Route = createFileRoute('/')({ component: App })
+
+export const Route = createFileRoute('/')({
+  component: App,
+  loader: () => {
+
+  },
+})
 
 function App() {
   return (
-    <h1>Hello Shopify!</h1>
+    <s-box padding="base" background="subdued" border="base" borderRadius="base">
+      <s-heading>Hello Shopify!</s-heading>
+    </s-box>
   )
 }

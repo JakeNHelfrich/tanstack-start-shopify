@@ -24,6 +24,10 @@ export const Route = createRootRoute({
         href: appCss,
       },
     ],
+    scripts: [
+      { src: "https://cdn.shopify.com/shopifycloud/app-bridge.js" },
+      { src: "https://cdn.shopify.com/shopifycloud/polaris.js" }
+    ]
   }),
 
   shellComponent: RootDocument,
