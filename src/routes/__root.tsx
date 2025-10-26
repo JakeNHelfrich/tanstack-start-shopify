@@ -15,6 +15,10 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
+        name: 'shopify-api-key',
+        content: process.env.SHOPIFY_API_KEY,
+      },
+      {
         title: 'TanStack Start Starter',
       },
     ],
@@ -23,10 +27,20 @@ export const Route = createRootRoute({
         rel: 'stylesheet',
         href: appCss,
       },
+      {
+        rel: 'preconnect',
+        href: "https://cdn.shopify.com/"
+      },
     ],
     scripts: [
-      { src: "https://cdn.shopify.com/shopifycloud/app-bridge.js" },
-      { src: "https://cdn.shopify.com/shopifycloud/polaris.js" }
+      {
+        src: "https://cdn.shopify.com/shopifycloud/app-bridge.js",
+        async: false
+      },
+      {
+        src: "https://cdn.shopify.com/shopifycloud/polaris.js",
+        async: false
+      },
     ]
   }),
 
@@ -40,7 +54,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         <HeadContent />
       </head>
       <body>
-
         {children}
         <TanStackDevtools
           config={{

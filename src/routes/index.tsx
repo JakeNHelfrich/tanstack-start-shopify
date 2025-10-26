@@ -1,16 +1,21 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { ClientOnly, createFileRoute } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/')({
   component: App,
-  loader: () => {
-
-  },
 })
 
 function App() {
   return (
-    <s-box padding="base" background="subdued" border="base" borderRadius="base">
-      <s-heading>Hello Shopify!</s-heading>
-    </s-box>
+    <s-page heading="Testing!">
+      <ClientOnly>
+        <s-button variant="primary" slot="primary-action">
+          Primary Action!
+        </s-button>
+      </ClientOnly>
+
+      <s-section heading="About">
+        <s-paragraph>This is a tanstack-start shopify app template.</s-paragraph>
+      </s-section>
+    </s-page>
   )
 }
