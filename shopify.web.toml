@@ -1,4 +1,4 @@
-roles = ["frontend"]
+roles = ["frontend", "backend"]
 
 auth_callback_path = [ ]
 
