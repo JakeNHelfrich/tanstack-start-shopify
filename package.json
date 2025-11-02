@@ -1,0 +1,5 @@
+{
+  "name": "tanstack-start-shopify",
+  "version": "1.0.0",
+  "description": "The root level package definition required by shopify's cli."
+}

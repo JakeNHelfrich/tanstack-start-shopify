@@ -3,6 +3,8 @@ name = "jake-tanstack-local"
 application_url = "https://shopify.dev/apps/default-app-home"
 embedded = true
 
+web_directories = ["merchant-ui"]
+
 [webhooks]
 api_version = "2025-10"
 
